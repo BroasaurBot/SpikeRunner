@@ -116,16 +116,6 @@ jupyter notebook neural_network/train_mlp.ipynb
 
 The notebook performs a deterministic, stratified split at the recording-file level. Test recordings are removed from the training set before fitting. Saving a newly trained checkpoint is an explicit final step so the curated model is not overwritten accidentally.
 
-## Historical results and interpretation
-
-The original development runs showed that the MLP could learn separable signal patterns for neutral activity, left and right eye movements, and double blinks in the collected recordings. The archived training curves are retained as records of development:
-
-| Training accuracy | Cross-entropy loss |
-| --- | --- |
-| ![Historical training accuracy](docs/images/historical_training_accuracy.png) | ![Historical training loss](docs/images/historical_training_loss.png) |
-
-These plots must not be interpreted as evidence of subject-independent accuracy. The earlier notebook allowed overlap between nominal test files and the training collection; this repository corrects that split and therefore does not repeat the earlier perfect-confusion-matrix claim.
-
 ## Limitations
 
 - Electrophysiological eye signals are sensitive to electrode placement, contact quality, motion, blinking, and environmental noise.
@@ -134,7 +124,4 @@ These plots must not be interpreted as evidence of subject-independent accuracy.
 - The timing and filtering choices reflect a prototype rather than a clinically validated signal-processing pipeline.
 - Retraining requires separately obtained recordings that are not distributed here for privacy reasons.
 
-## Media and licensing notice
-
-The image and sound files are retained so the historical game can run, but their original provenance and licensing were not recorded. Verify or replace these assets before making the repository public. No open-source licence is included while that provenance remains unresolved.
 
