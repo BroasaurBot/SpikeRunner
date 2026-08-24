@@ -4,9 +4,6 @@ Spiker Runner is a three-lane, Subway Surfers-inspired game controlled by eye mo
 
 This repository extracts and documents the game, neural-network, training, signal-acquisition, and live-integration work developed by Riley Jones.
 
-> [!IMPORTANT]
-> This is an educational research prototype, not a medical device or accessibility product. It should not be used for diagnosis, treatment, safety-critical control, or unsupervised human experimentation.
-
 ## System overview
 
 ```mermaid
@@ -31,7 +28,7 @@ The original classifier is a multilayer perceptron with an 80-value input window
 
 ![Historical signal-classification example](docs/images/signal_classification_example.png)
 
-The figure above is a historical development output showing event detections over a recorded signal. It is illustrative rather than an independently validated performance result.
+The figure above is a historical development output showing event detections over a recorded signal; you can see the identification of a Left, Right, and Double Blink event. 
 
 ## Repository structure
 
